@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612070611
+! Version: 202612071702
 ! Title: EasyList Germany
-! Last modified: 07 Dec 2026 06:11 UTC
+! Last modified: 07 Dec 2026 17:02 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 33eaa9fc9262c2b13a104aa42f82d3e66ee49b32
+! Commit: 88c85f916dda826f725ab3bd4e070a1c0685fd99
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -3792,6 +3792,8 @@ focus.de##.cad_native
 1000ps.at##.cadbox
 barrierefreie-immobilie.de,heizsparer.de##.cadheight[style="min-height:600px;"]
 fairaudio.de##.candy-top
+googlewatchblog.de##.card-content > center:has(> h5 > a[href^="https://link.amazon/"])
+googlewatchblog.de##.card-content > p:has(> strong:first-child + a[href^="https://amzn.to/"])
 filmlaune.de##.card-streaming-btns
 neuwagen.de##.cardealers
 anzeigervomrottal.ch##.carousel
