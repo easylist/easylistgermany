@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612111710
+! Version: 202612111712
 ! Title: EasyList Germany
-! Last modified: 11 Dec 2026 17:10 UTC
+! Last modified: 11 Dec 2026 17:12 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 24ec05d75c228e8442de49b092d1d08940edc933
+! Commit: 78090097c524b63fbd97d3837478994ee14e36c8
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -3949,6 +3949,7 @@ report24.news##.elementor-element-ef8547e
 femotion.de##.elementor-element-f2d5c64
 radioholiday.de##.elementor-element-f3e9036
 buongiornosuedtirol.it##.elementor-element-f4432e8
+n-tv.de##.ems-slot
 spielen-slots.at,spielen-slots.com,spielen-slots.de##.end-to-end-banner
 etcg.de##.eral_wrapper
 marina.ch##.et_pb_row_0_tb_header
@@ -5481,7 +5482,6 @@ hamburg-magazin.de,kiel-magazin.de,luebeck-magazin.de##.article__ad__wrapper
 t-online.de##.css-1gm9xpz
 t-online.de##.css-1lb3bt5
 t-online.de##.css-2k2lok
-n-tv.de##.ems-slot
 fitbook.de,myhomebook.de,stylebook.de,techbook.de,travelbook.de##.ob-p.ob-dynamic-rec-container
 jetzt.de,prosieben.de,transfermarkt.de,tvspielfilm.de##.plistaList > .itemLinkPET
 plista.com##.plistaList > .plista_widget_belowArticle_item[data-type="pet"]
@@ -5499,18 +5499,18 @@ t-online.de##[data-commercial-format]
 chip.de##[data-island="AdSlot"]
 chip.de##[data-island="OopAdSlots"]
 willhaben.at##[data-testid="top-ads-large"]
-autobild.de,bz-berlin.de,computerbild.de,finanzen.net,n-tv.de,ran.de##a[data-nvp*="'trafficUrl':'https://paid.outbrain.com/network/redir?"]
-autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,n-tv.de,ran.de##a[data-oburl^="https://paid.outbrain.com/network/redir?"]
-autobild.de,bz-berlin.de,computerbild.de,finanzen.net,n-tv.de,ran.de##a[data-redirect^="https://paid.outbrain.com/network/redir?"]
+autobild.de,bz-berlin.de,computerbild.de,finanzen.net,ran.de##a[data-nvp*="'trafficUrl':'https://paid.outbrain.com/network/redir?"]
+autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,ran.de##a[data-oburl^="https://paid.outbrain.com/network/redir?"]
+autobild.de,bz-berlin.de,computerbild.de,finanzen.net,ran.de##a[data-redirect^="https://paid.outbrain.com/network/redir?"]
 ableitungsrechner.net,integralrechner.de##a[href*="//www.amazon."][href*="tag="]
 plista.com##a[href^="http://click.plista.com/pets"]
 finanzen.net##a[href^="https://ad.doubleclick.net/"]
-autobild.de,bz-berlin.de,computerbild.de,finanzen.net,n-tv.de,ran.de##a[href^="https://paid.outbrain.com/network/redir?"]
+autobild.de,bz-berlin.de,computerbild.de,finanzen.net,ran.de##a[href^="https://paid.outbrain.com/network/redir?"]
 musikexpress.de##a[href^="https://popup.taboola.com/"]
 fitbook.de,stylebook.de,travelbook.de##a[href^="https://www.communicationads.net/tc.php"] > img
 ratehase.de##a[onclick^="setAdClick"]
-autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,fitbook.de,metal-hammer.de,musikexpress.de,myhomebook.de,n-tv.de,pcwelt.de,ran.de,rollingstone.de,sport.de,stylebook.de,techbook.de,travelbook.de,tvspielfilm.de,widgets.outbrain.com##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"]
-autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,n-tv.de,ran.de##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"] + .ob_source
+autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,fitbook.de,metal-hammer.de,musikexpress.de,myhomebook.de,pcwelt.de,ran.de,rollingstone.de,sport.de,stylebook.de,techbook.de,travelbook.de,tvspielfilm.de,widgets.outbrain.com##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"]
+autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,ran.de##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"] + .ob_source
 t-online.de##aside[data-testid="StageLayout.StreamItem"]
 wort.lu##div[class^="ad-element_"]
 t-online.de##div[class^="adContainer"]
@@ -6037,7 +6037,6 @@ beeg-pornos.com,deinesexfilme.com,deinesexvideos.com,deutscherporno.biz,einfacht
 @@||metal-hammer.de^$generichide
 @@||musikexpress.de^$generichide
 @@||myhomebook.de^$generichide
-@@||n-tv.de^$generichide
 @@||onvista.de^$generichide
 @@||pcwelt.de^$generichide
 @@||ran.de^$generichide
