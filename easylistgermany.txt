@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612111712
+! Version: 202612111714
 ! Title: EasyList Germany
-! Last modified: 11 Dec 2026 17:12 UTC
+! Last modified: 11 Dec 2026 17:14 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 8896325ced654f2540110335ebe2a4f271798de8
+! Commit: 74c41e6bfd2d1b389d38c69986c0934cb5a3e10b
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -5509,7 +5509,7 @@ autobild.de,bz-berlin.de,computerbild.de,finanzen.net,ran.de##a[href^="https://p
 musikexpress.de##a[href^="https://popup.taboola.com/"]
 fitbook.de,stylebook.de,travelbook.de##a[href^="https://www.communicationads.net/tc.php"] > img
 ratehase.de##a[onclick^="setAdClick"]
-autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,fitbook.de,metal-hammer.de,musikexpress.de,myhomebook.de,pcwelt.de,ran.de,rollingstone.de,sport.de,stylebook.de,techbook.de,travelbook.de,tvspielfilm.de,widgets.outbrain.com##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"]
+autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,fitbook.de,metal-hammer.de,musikexpress.de,myhomebook.de,pcwelt.de,ran.de,rollingstone.de,stylebook.de,techbook.de,travelbook.de,tvspielfilm.de,widgets.outbrain.com##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"]
 autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,ran.de##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"] + .ob_source
 t-online.de##aside[data-testid="StageLayout.StreamItem"]
 wort.lu##div[class^="ad-element_"]
@@ -6044,7 +6044,6 @@ beeg-pornos.com,deinesexfilme.com,deinesexvideos.com,deutscherporno.biz,einfacht
 @@||rhodesian-ridgeback-forum.org^$generichide
 @@||rollingstone.de^$generichide
 @@||spiele.bild.de^$generichide
-@@||sport.de^$generichide
 @@||sport1.de^$generichide
 @@||sportbild.bild.de^$generichide
 @@||stylebook.de^$generichide
