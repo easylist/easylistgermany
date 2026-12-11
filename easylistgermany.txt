@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612111717
+! Version: 202612111719
 ! Title: EasyList Germany
-! Last modified: 11 Dec 2026 17:17 UTC
+! Last modified: 11 Dec 2026 17:19 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 49a2b61e60a6e1a3d649e8e49ab06b0f8d5a6b1f
+! Commit: 60c6fd0bafc74e13f9d6826c369f6fb8b0749bc4
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -3140,7 +3140,6 @@ tiervermittlung.de###petsexpert
 photovoltaikforum.com###pf_incontent_2
 belgieninfo.net###pis_posts_in_sidebar-6
 comunio.de###pla
-moviejones.de###plista
 extremnews.com###portlet-advertisement-right
 comunio.de###pra
 wein.plus###premium-partners
@@ -3799,7 +3798,6 @@ anzeigervomrottal.ch##.carousel
 alles-mahlsdorf.de##.category-werbung-kopfzeile
 faktastisch.de##.cca
 all-electronics.de,automobil-produktion.de,automotiveit.eu,chemietechnik.de,fertigung.de,fluid.de,instandhaltung.de,ke-next.de,kgk-rubberpoint.de,ki-portal.de,neue-verpackung.de,pharma-food.de,plastverarbeiter.de,produktion.de,technik-einkauf.de,werkzeug-formenbau.de##.ce_banneradbox
-e-formel.de##.ce_plista
 technik-einkauf.de##.ce_promotionbox
 boerse-daily.de##.ce_rsce_bd_werbung
 utopia.de##.channel-logo-desc
@@ -5073,8 +5071,8 @@ amazon.de##div[data-ad-id]
 heute.at##div[data-ad-position]
 pcspezialist.de##div[data-ad-type]
 kurier.at,welt.de##div[data-ad]
-rtl.de,vox.de##div[data-adformat="halfpage"]
-rtl.de,vox.de##div[data-adformat="rectangle"]
+rtl.de##div[data-adformat="halfpage"]
+rtl.de##div[data-adformat="rectangle"]
 tierfans.net,unnuetzes.com,unsere-helden.com##div[data-ads-provider="sdg"]
 gmx.net,web.de##div[data-adservice-slot]
 studysmarter.de##div[data-adv-location]
@@ -5483,8 +5481,6 @@ t-online.de##.css-1gm9xpz
 t-online.de##.css-1lb3bt5
 t-online.de##.css-2k2lok
 fitbook.de,myhomebook.de,stylebook.de,techbook.de,travelbook.de##.ob-p.ob-dynamic-rec-container
-plista.com##.plistaList > .plista_widget_belowArticle_item[data-type="pet"]
-notebookchat.com,prosieben.de,tvspielfilm.de##.plistaList > .plista_widget_underArticle_item[data-type="pet"]
 ratehase.de##.sidestickycon300x600
 autobild.de,computerbild.de##.superbannerBtfContainer
 pcwelt.de##.taboola_container
@@ -5502,13 +5498,12 @@ autobild.de,bz-berlin.de,computerbild.de,finanzen.net,ran.de##a[data-nvp*="'traf
 autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,ran.de##a[data-oburl^="https://paid.outbrain.com/network/redir?"]
 autobild.de,bz-berlin.de,computerbild.de,finanzen.net,ran.de##a[data-redirect^="https://paid.outbrain.com/network/redir?"]
 ableitungsrechner.net,integralrechner.de##a[href*="//www.amazon."][href*="tag="]
-plista.com##a[href^="http://click.plista.com/pets"]
 finanzen.net##a[href^="https://ad.doubleclick.net/"]
 autobild.de,bz-berlin.de,computerbild.de,finanzen.net,ran.de##a[href^="https://paid.outbrain.com/network/redir?"]
 musikexpress.de##a[href^="https://popup.taboola.com/"]
 fitbook.de,stylebook.de,travelbook.de##a[href^="https://www.communicationads.net/tc.php"] > img
 ratehase.de##a[onclick^="setAdClick"]
-autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,fitbook.de,metal-hammer.de,musikexpress.de,myhomebook.de,pcwelt.de,ran.de,rollingstone.de,stylebook.de,techbook.de,travelbook.de,tvspielfilm.de,widgets.outbrain.com##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"]
+autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,fitbook.de,metal-hammer.de,musikexpress.de,myhomebook.de,pcwelt.de,ran.de,rollingstone.de,stylebook.de,techbook.de,travelbook.de,widgets.outbrain.com##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"]
 autobild.de,bz-berlin.de,chip.de,computerbild.de,finanzen.net,ran.de##a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"][target="_blank"] + .ob_source
 t-online.de##aside[data-testid="StageLayout.StreamItem"]
 wort.lu##div[class^="ad-element_"]
@@ -6047,8 +6042,6 @@ beeg-pornos.com,deinesexfilme.com,deinesexvideos.com,deutscherporno.biz,einfacht
 @@||stylebook.de^$generichide
 @@||techbook.de^$generichide
 @@||travelbook.de^$generichide
-@@||tvspielfilm.de^$generichide
-@@||vox.de^$generichide
 @@||welt.de^$generichide
 @@||www.t-online.de^$generichide
 ! !
