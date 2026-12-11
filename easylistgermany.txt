@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612111716
+! Version: 202612111717
 ! Title: EasyList Germany
-! Last modified: 11 Dec 2026 17:16 UTC
+! Last modified: 11 Dec 2026 17:17 UTC
 ! Expires: 1 days (update frequency)
-! Commit: f646089f87f732a4b7aa7dad873c1bb52015b7bf
+! Commit: 49a2b61e60a6e1a3d649e8e49ab06b0f8d5a6b1f
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -5483,16 +5483,15 @@ t-online.de##.css-1gm9xpz
 t-online.de##.css-1lb3bt5
 t-online.de##.css-2k2lok
 fitbook.de,myhomebook.de,stylebook.de,techbook.de,travelbook.de##.ob-p.ob-dynamic-rec-container
-jetzt.de,prosieben.de,transfermarkt.de,tvspielfilm.de##.plistaList > .itemLinkPET
 plista.com##.plistaList > .plista_widget_belowArticle_item[data-type="pet"]
 notebookchat.com,prosieben.de,tvspielfilm.de##.plistaList > .plista_widget_underArticle_item[data-type="pet"]
 ratehase.de##.sidestickycon300x600
 autobild.de,computerbild.de##.superbannerBtfContainer
 pcwelt.de##.taboola_container
-businessinsider.de,bz-berlin.de,giga.de,myhomebook.de,t-online.de,transfermarkt.de##.trc-content-sponsored
-businessinsider.de,giga.de,metal-hammer.de,myhomebook.de,t-online.de,transfermarkt.de##.trc-content-sponsoredUB
+businessinsider.de,bz-berlin.de,giga.de,myhomebook.de,t-online.de##.trc-content-sponsored
+businessinsider.de,giga.de,metal-hammer.de,myhomebook.de,t-online.de##.trc-content-sponsoredUB
 computerbild.de##.trc_related_container .syndicatedItem:not(.inNetworkItem)
-businessinsider.de,bz-berlin.de,fitbook.de,giga.de,jetzt.de,myhomebook.de,noizz.de,sportbild.bild.de,t-online.de,techbook.de,transfermarkt.de,travelbook.de,welt.de##.trc_related_container div[data-item-syndicated="true"]
+businessinsider.de,bz-berlin.de,fitbook.de,giga.de,jetzt.de,myhomebook.de,noizz.de,sportbild.bild.de,t-online.de,techbook.de,travelbook.de,welt.de##.trc_related_container div[data-item-syndicated="true"]
 bz-berlin.de,metal-hammer.de,musikexpress.de,rollingstone.de,stylebook.de##.trc_related_container div[data-item-syndicated="true"]:not(.inNetworkItem)
 wort.lu##[class*="use-theme-class_sponsored_"]
 t-online.de##[data-commercial-format]
@@ -6047,7 +6046,6 @@ beeg-pornos.com,deinesexfilme.com,deinesexvideos.com,deutscherporno.biz,einfacht
 @@||sportbild.bild.de^$generichide
 @@||stylebook.de^$generichide
 @@||techbook.de^$generichide
-@@||transfermarkt.de^$generichide
 @@||travelbook.de^$generichide
 @@||tvspielfilm.de^$generichide
 @@||vox.de^$generichide
