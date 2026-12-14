@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612141717
+! Version: 202612141720
 ! Title: EasyList Germany
-! Last modified: 14 Dec 2026 17:17 UTC
+! Last modified: 14 Dec 2026 17:20 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 90e274ec19741ea616b29f3a86e1d2a9d9edce06
+! Commit: 2c2e861964f5a599a94b962977275634908cc6f6
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -5670,6 +5670,7 @@ redcare-apotheke.ch,shop-apotheke.*##[data-qa-id="cross-sell-widget"] li:has(> [
 mediamarkt.*,saturn.de##[data-test="mms-product-card"]:has(div[data-test="mms-plp-sponsored"])
 mobile.de##[data-testid="card-layout-wrapper"] article:has([data-testid="grid-sponsored-badge"])
 obi.*##[data-track-section^="home-topteaser"]:has(hobi-advertiser-tag)
+mopo.de##[id$="-ticker"]:has(article[data-section="advertorial"])
 ariva.de##a.background-red-bright:has(span.anzeige)
 chip.de##a:has(> img:only-child:not([class]):not([srcset]):not([loading]))
 hd-source.to##a[href*="/out/af.php"]:has(> img.hosterpic) {pointer-events:none;}
