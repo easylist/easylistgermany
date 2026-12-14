@@ -3047,6 +3047,7 @@ redcare-apotheke.ch,shop-apotheke.*##[data-qa-id="cross-sell-widget"] li:has(> [
 mediamarkt.*,saturn.de##[data-test="mms-product-card"]:has(div[data-test="mms-plp-sponsored"])
 mobile.de##[data-testid="card-layout-wrapper"] article:has([data-testid="grid-sponsored-badge"])
 obi.*##[data-track-section^="home-topteaser"]:has(hobi-advertiser-tag)
+mopo.de##[id$="-ticker"]:has(article[data-section="advertorial"])
 ariva.de##a.background-red-bright:has(span.anzeige)
 chip.de##a:has(> img:only-child:not([class]):not([srcset]):not([loading]))
 hd-source.to##a[href*="/out/af.php"]:has(> img.hosterpic) {pointer-events:none;}
