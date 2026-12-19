@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612191818
+! Version: 202612191839
 ! Title: EasyList Germany
-! Last modified: 19 Dec 2026 18:18 UTC
+! Last modified: 19 Dec 2026 18:39 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 9d881a7a1ecc7e3f93b25459ccfb4cbfc83064ea
+! Commit: 7d2557f011a245c62ab77155e448c3a8af2f265c
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -4404,6 +4404,7 @@ boersennews.de##.pub_slot_d
 mallorcazeitung.es##.publi_cabecera_270
 mallorcazeitung.es##.publi_mega
 mallorcamagazin.com##.publicidad
+oekotest.de##.pxp-ad
 t-online.de##.py-16.bg-alpine.border-b.border-solid.border-whitelilac.md\:min-w-page
 t-online.de##.py-16.md\:py-24.border-solid.border-whitelilac.text-trout.leading-17.md\:hidden
 lifechannel.ch##.pz_cont
