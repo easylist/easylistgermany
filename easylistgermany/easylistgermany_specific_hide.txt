@@ -3277,6 +3277,11 @@ zentrum-der-gesundheit.de#?#span:has-text(/ANZ|EIGE/) + button
 zentrum-der-gesundheit.de#?#span:has-text(/ANZ|EIGE/) + div
 ! remove:true;
 chip.de##.ft-charts-main > div:not(.List):not(.caps) {remove:true;}
+! CSS filters
+netzwelt.de###footer { margin-top: -20px; }
+netzwelt.de###header { position: sticky; top: 0; grid-template-rows: 30px auto auto; overflow-x: clip; }
+netzwelt.de###main { margin-top: 0; row-gap: 20px; }
+netzwelt.de###tn { min-height: 55px; }
 ! top-level domain wildcard
 finanzen.*###HomepageIssuerNews
 wieistmeineip.*###billboard
