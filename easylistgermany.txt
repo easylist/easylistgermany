@@ -3,7 +3,7 @@
 ! Title: EasyList Germany
 ! Last modified: 19 Dec 2026 11:43 UTC
 ! Expires: 1 days (update frequency)
-! Commit: f87e0f03d3e3f9769c83f7fc49d05dfff611497b
+! Commit: ee431c74ca91fb0082ed47b219471006fb19cbe3
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -2646,8 +2646,6 @@ teltarif.de###LxLottoBox
 teltarif.de###LxShop
 teltarif.de###LxTN2ADV
 teltarif.de###LxTNADV
-chip.de###M1:has(.page--has-billboard) {top:0;}
-chip.de###M1:has(.page--has-billboard) ~ .Footer {margin-top:0;}
 slashcam.de###MEDMRECHome
 slashcam.de###MEDMRECHome2Lazy
 slashcam.de###MEDMRECHome3Lazy
@@ -5900,6 +5898,8 @@ zentrum-der-gesundheit.de#?#span:has-text(/ANZ|EIGE/) + div
 ! remove:true;
 chip.de##.ft-charts-main > div:not(.List):not(.caps) {remove:true;}
 ! CSS filters
+chip.de###M1:has(.page--has-billboard) {top:0;}
+chip.de###M1:has(.page--has-billboard) ~ .Footer {margin-top:0;}
 netzwelt.de###footer { margin-top: -20px; }
 netzwelt.de###header { position: sticky; top: 0; grid-template-rows: 30px auto auto; overflow-x: clip; }
 netzwelt.de###main { margin-top: 0; row-gap: 20px; }
