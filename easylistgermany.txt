@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612170618
+! Version: 202612191143
 ! Title: EasyList Germany
-! Last modified: 17 Dec 2026 06:18 UTC
+! Last modified: 19 Dec 2026 11:43 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 6bd2298ed2ad710fff0cbc73529b11c9c5d599ac
+! Commit: f87e0f03d3e3f9769c83f7fc49d05dfff611497b
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -5899,6 +5899,11 @@ zentrum-der-gesundheit.de#?#span:has-text(/ANZ|EIGE/) + button
 zentrum-der-gesundheit.de#?#span:has-text(/ANZ|EIGE/) + div
 ! remove:true;
 chip.de##.ft-charts-main > div:not(.List):not(.caps) {remove:true;}
+! CSS filters
+netzwelt.de###footer { margin-top: -20px; }
+netzwelt.de###header { position: sticky; top: 0; grid-template-rows: 30px auto auto; overflow-x: clip; }
+netzwelt.de###main { margin-top: 0; row-gap: 20px; }
+netzwelt.de###tn { min-height: 55px; }
 ! top-level domain wildcard
 finanzen.*###HomepageIssuerNews
 wieistmeineip.*###billboard
