@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612191204
+! Version: 202612191818
 ! Title: EasyList Germany
-! Last modified: 19 Dec 2026 12:04 UTC
+! Last modified: 19 Dec 2026 18:18 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 390304851ab03842edfd9af56ae6e5b885c9084e
+! Commit: 9d881a7a1ecc7e3f93b25459ccfb4cbfc83064ea
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 ! 
@@ -5091,7 +5091,6 @@ heise.de##div[data-module-name="AdModule"]
 otto.de##div[data-module-type="SHOPPROMO_LARGE"]
 chip.de##div[data-qa-download-page-buy-button]
 giga.de##div[data-sdg-ad]
-fupa.net##div[data-sentry-component="AdSlotContainer"]
 haus.de##div[data-sentry-component="ParagraphAdSlotVlyby"]
 haus.de##div[data-sentry-component="STFAdSlot"]
 gmx.net##div[data-service-slot^="box_"]
