@@ -36,7 +36,7 @@ importers:
         version: 15.0.14
       js-yaml:
         specifier: '>=4.3.2 <5.0.0'
-        version: 4.3.2
+        version: 4.3.3
       minimatch:
         specifier: '>=11.0.25'
         version: 11.0.25
@@ -163,8 +163,8 @@ packages:
     resolution: {integrity: sha512-WhB9zCku7EGTj/HQQRz5aUQEUeoQZH2bWcltRErOpymJ4boYE6wL9Tbr23krRPSZ+C5zqNSrSw+Cc7sZZ4b7vg==}
     engines: {node: '>=0.10.0'}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   json5@2.2.3:
@@ -330,7 +330,7 @@ snapshots:
     dependencies:
       '@adguard/agtree': 2.3.0
       '@babel/runtime': 7.28.6
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
 
   '@babel/runtime-corejs3@7.29.0':
     dependencies:
@@ -414,7 +414,7 @@ snapshots:
 
   isobject@3.0.1: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
